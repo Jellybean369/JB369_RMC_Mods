@@ -1,0 +1,21 @@
+[TITLE]
+Wonderhoy over Sega Screen
+[SHRTDESC]
+Wonderhoy is not even a real word.
+[CREDITS]
+Jellybean369 - The one who made this/the guy that believes Wonderhoy isn't a word
+Sega
+Colorful Palate
+Rene_SF
+[IMAGES]
+6a9367f11ea57.jpg
+6a93683f0090e.jpg
+6a9368038d156.jpg
+[FEATUREIMG]
+6a9367f11ea57.jpg
+[FILES]
+wonderhoy_over_sega_screen.zip
+[UPLOADTIME]
+1788045485
+[UPDATETIME]
+1788214924
